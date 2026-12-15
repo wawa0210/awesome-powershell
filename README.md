@@ -131,3 +131,4 @@ Powershell 最佳实践 | [awesome-powershell](powershell_en.md)
 - https://github.com/davatron5000/can-i-subsystem-it
 - Awesome WSL: https://github.com/sirredbeard/Awesome-WSL
 - Tips and guides for new bash users: https://github.com/abergs/ubuntuonwindows
+- [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) - Protect scripts in best-practice automation workflows.
